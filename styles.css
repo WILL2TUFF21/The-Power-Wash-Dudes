@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Power Wash Dudes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fdf6e3;
+      color: #222;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #0099cc;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      padding: 20px;
+    }
+    .highlight {
+      background: #ffcc00;
+      padding: 10px;
+      border-radius: 5px;
+    }
+    .deals, .combo, .addons, .contact {
+      margin-top: 20px;
+    }
+    h2 {
+      color: #006699;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li::before {
+      content: '🧼';
+      margin-right: 10px;
+    }
+    .footer {
+      background: #0099cc;
+      color: #fff;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🧼 THE POWER WASH DUDES</h1>
+    <p>Professional Pressure Washing You Can Trust</p>
+    <p>Serving Homes & Businesses | Fast • Affordable • Reliable</p>
+  </header>
+
+  <section class="deals">
+    <h2>💥 CURRENT SPECIALS</h2>
+    <ul>
+      <li>First-Time Customer? – $25 OFF your first power wash</li>
+      <li>Neighbor Discount – Book 2+ homes on the same street: 15% OFF</li>
+      <li>Referral Rewards – Refer a friend: BOTH get $20 OFF</li>
+    </ul>
+  </section>
+
+  <section class="combo">
+    <h2>💧 POWER PACK COMBO DEALS</h2>
+    <ul>
+      <li>🏡 Curb Appeal Special – House Siding + Driveway + Walkway ➡ Save 20%</li>
+      <li>🎉 Backyard Refresh – Deck + Patio + Fence Cleaning ➡ $199 (limited time)</li>
+      <li>💦 The Works – Full Exterior Clean ➡ Save up to $100</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>💙 COMMUNITY DISCOUNTS – 10% OFF</h2>
+    <ul>
+      <li>🎖️ Military & Veterans</li>
+      <li>👮‍♂️ First Responders</li>
+      <li>👵 Seniors (65+)</li>
+      <li>📚 Teachers & Educators</li>
+    </ul>
+    <p><em>*ID required. Cannot be combined with other offers.</em></p>
+  </section>
+
+  <section>
+    <h2>🚨 Seasonal & Subscription Plans</h2>
+    <p>Keep your property fresh year-round (Spring • Summer • Fall • Winter).</p>
+    <p><strong>➡ Save up to 25% with pre-scheduled cleanings!</strong></p>
+  </section>
+
+  <section class="addons">
+    <h2>🧽 Add-On Services</h2>
+    <ul>
+      <li>Trash Bin Wash</li>
+      <li>Garage Door Area</li>
+      <li>Outdoor Furniture Rinse</li>
+      <li>Fence or Gutter Cleaning</li>
+    </ul>
+    <p><strong>➡ Ask for custom pricing!</strong></p>
+  </section>
+
+  <section class="contact">
+    <h2>📍 Serving Phoenixville</h2>
+    <ul>
+      <li>✅ Residential & Commercial</li>
+      <li>✅ Fully Insured</li>
+      <li>✅ Satisfaction Guaranteed</li>
+    </ul>
+    <h2>📞 CALL OR TEXT TO BOOK NOW!</h2>
+    <p><strong>📱 (267) 374-7124</strong></p>
+    <blockquote>💬 “Fast, friendly, and my house looks brand new!” — Happy Customer</blockquote>
+  </section>
+
+  <div class="footer">
+    &copy; 2025 The Power Wash Dudes. All rights reserved.
+  </div>
+</body>
+</html>
